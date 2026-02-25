@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Personal Portfolio Website" />
+  <meta name="keywords" content="Portfolio, Web Developer, Projects" />
+  <meta name="author" content="Omkar Lonkar" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omkar Lonkar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header>
+  <h1>Omkar Manik Lonkar</h1>
+  <p>Full Stack Web Development Intern</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#resume">Resume</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a BE E&TC student with strong interest in web development and software engineering.
+    I have worked on IoT and AI-based projects and enjoy building real-world applications.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>HTML, CSS, JavaScript</li>
+    <li>Java, Python</li>
+    <li>Node.js (Basics)</li>
+    <li>Git & GitHub</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Smart Wheelchair using EMG & EOG</h3>
+    <p>Assistive wheelchair controlled using human muscle and eye signals.</p>
+  </div>
+
+  <div class="project">
+    <h3>AI-Based Fruit Plucking Robotic Arm</h3>
+    <p>Robotic arm using AI vision to identify and pluck fruits automatically.</p>
+  </div>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <a href="resume.pdf" download class="btn">Download Resume</a>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Omkar Lonkar | Portfolio Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
